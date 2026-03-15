@@ -1,0 +1,32 @@
+h1{
+    color: azure;
+    text-align: center;
+}
+
+p{
+    
+    color: azure;
+    text-align: center;
+    font-weight: bold;
+}
+button{
+
+    opacity: 75%;
+    font-size: xx-large;
+    font-style: italic;
+    color: white;
+    border: none;
+    height: 50px;
+    width: 205px;
+    border-radius: 15px;
+    font-weight: bold;
+    margin: 7px;
+    transition: all 1s,
+    box-shadow 0.25s,
+    width 0.4s ,height 0.4s   
+    
+}
+body{
+    color: black;    
+    
+}
